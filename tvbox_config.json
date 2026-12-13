@@ -1,85 +1,22 @@
 {
   "sites": [
+    {"key": "src5", "name": "暴风资源", "type": 1, "api": "http://apibfzy.com/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filterable": 1},
+    {"key": "src4", "name": "IK采集", "type": 1, "api": "http://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/", "searchable": 1, "quickSearch": 1, "filterable": 1},
+    {"key": "src6", "name": "金鹰资源", "type": 1, "api": "http://jyzyapi.com/api.php/provide/vod", "searchable": 1, "quickSearch": 1, "filterable": 1},
+    {"key": "src8", "name": "量子资源", "type": 1, "api": "http://lzzyapi.com/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filterable": 1},
+    {"key": "src9", "name": "百度资源", "type": 1, "api": "http://api.apibdzy.com/api.php/provide/vod", "searchable": 1, "quickSearch": 1, "filterable": 1}
+  ],
+  "lives": [
     {
-      "key": "src1",
-      "name": "虎牙采集",
-      "type": 1,
-      "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "src2",
-      "name": "火狐采集",
-      "type": 1,
-      "api": "https://hhzyapi.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "src3",
-      "name": "淘片采集",
-      "type": 1,
-      "api": "https://taopianapi.com/cjapi/mc/vod/json.html",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "src4",
-      "name": "IK采集",
-      "type": 1,
-      "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "src5",
-      "name": "暴风资源",
-      "type": 1,
-      "api": "https://apibfzy.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "src6",
-      "name": "金鹰资源",
-      "type": 1,
-      "api": "https://jyzyapi.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "src7",
-      "name": "光速资源",
-      "type": 1,
-      "api": "https://api.guangsuapi.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "src8",
-      "name": "量子资源",
-      "type": 1,
-      "api": "https://lzzyapi.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "src9",
-      "name": "百度资源",
-      "type": 1,
-      "api": "https://api.apibdzy.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
+      "name": "纯HTTP直播",
+      "type": 0,
+      "url": "https://ghproxy.net/https://raw.githubusercontent.com/game1991/tvbox-config/master/live_http.m3u",
+      "playerType": 1,
+      "ua": "Mozilla/5.0 (Linux; Android 4.4.2) AppleWebKit/537.36",
+      "epg": ""
     }
+  ],
+  "urls": [
+    "https://ghproxy.net/https://raw.githubusercontent.com/game1991/tvbox-config/master/tvbox_config.json"
   ]
 }
